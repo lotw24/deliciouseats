@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delicious Eats</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="bg-white/90 fixed w-full top-0 left-0 z-50">
+    <nav class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+      <div class="text-2xl font-bold text-amber-900" style="font-family: monospace;">Delicious Eats.</div>
+      <input type="checkbox" id="menu-toggle" class="peer hidden">
+      <label for="menu-toggle" class="cursor-pointer md:hidden text-2xl text-gray-700">&#9776;</label>
+      <ul class="w-full md:w-auto flex-col md:flex-row md:flex hidden peer-checked:flex items-start md:items-center gap-4 md:gap-8 font-medium mt-4 md:mt-0 text-sky-500">
+        <li><a href="#home" class="hover:text-sky-600">Home</a></li>
+        <li><a href="#about" class="hover:text-sky-600">About Us</a></li>
+        <li><a href="#contact" class="hover:text-sky-600">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <section id="home"
+           class="min-h-screen flex items-center justify-center text-left px-6 bg-cover bg-center relative"
+           style="background-image: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1500&q=80');">
+    <div class=" p-8">
+      <h1 class="text-4xl md:text-6xl font-semibold mb-4 text-white">Experience the <br>Best Food</h1>
+      <a href="#contact" class="bg-amber-600 hover:bg-amber-700 text-white px-8 py-3 rounded-lg transition">
+        Order Now
+      </a>
+    </div>
+  </section>
+
+
+  <section id="about" class="max-w-6xl mx-auto py-20 px-6 grid md:grid-cols-2 gap-10 items-center">
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" class="rounded-xl shadow-lg" alt="Delicious food">
+    <div>
+      <h2 class="text-3xl font-bold text-amber-900 mb-4">About Us</h2>
+      <p class="text-gray-700">Delicious Eats is your go-to spot for fresh, mouth-watering meals prepared with care. Enjoy a cozy environment and flavors that keep you coming back for more.</p>
+    </div>
+  </section>
+  <section class="max-w-5xl mx-auto py-16 px-6">
+  <h2 class="text-3xl font-medium text-center mb-10">Today's Specials</h2>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+    <img
+      src="https://www.foodiesfeed.com/wp-content/uploads/2023/06/burger-with-melted-cheese-1024x1024.jpg.webp"
+      alt="Burger with melted cheese"
+      class="h-64 w-full object-cover rounded-xl shadow-md hover:scale-105 transition-transform duration-300"
+    >
+    <img
+      src="https://www.foodiesfeed.com/wp-content/uploads/2023/05/pizza-salami.jpg.webp"
+      alt="Pizza Salami"
+      class="h-64 w-full object-cover rounded-xl shadow-md hover:scale-105 transition-transform duration-300"
+    >
+    <img
+      src="https://www.foodiesfeed.com/wp-content/uploads/ff-images/2024/12/refreshing-lemon-cheesecake-slice-with-mint-garnish.jpg.webp"
+      alt="Lemon Cheesecake Slice"
+      class="h-64 w-full object-cover rounded-xl shadow-md hover:scale-105 transition-transform duration-300"
+    >
+  </div>
+</section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-sky-100 py-20 px-6 text-center">
+    <h2 class="text-3xl font-bold mb-4 text-sky-900">Get in Touch</h2>
+    <p class="text-gray-700 mb-6">123 Flavor Street, Food City | Open Daily: 8 AM - 10 PM</p>
+    <a href="mailto:info@deliciouseats.com" class="bg-amber-600 hover:bg-amber-700 text-white px-6 py-3 rounded-lg transition">
+      Email Us
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-amber-900 text-amber-100 text-center py-6">
+    © 2025 Delicious Eats. All rights reserved.
+  </footer>
+
+</body>
+</html>
